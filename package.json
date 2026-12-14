@@ -37,7 +37,7 @@
     "prepublishOnly": "bun test"
   },
   "devDependencies": {
-    "@types/node": "26.6.6"
+    "@types/node": "26.6.11"
   },
   "dependencies": {
     "inquirer": "^14.3.0"
